@@ -1,0 +1,4 @@
+order_id,expected_amount,phone,email,order_date,status
+SYN-01,3500.00,+213 555 000 001,example1@example.invalid,2026-01-12,delivered
+SYN-01,-3,abc,bad-email,2026-02-30,mystery
+SYN-03,1200,,,,pending
