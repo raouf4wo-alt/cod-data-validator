@@ -13,6 +13,10 @@ license-files = ["LICENSE"]
 authors = [{name = "raouf4wo-alt"}]
 classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
 
+[project.urls]
+Repository = "https://github.com/raouf4wo-alt/cod-data-validator"
+Issues = "https://github.com/raouf4wo-alt/cod-data-validator/issues"
+
 [project.scripts]
 cod-data-validator = "cod_data_validator.cli:main"
 
